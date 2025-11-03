@@ -1,11 +1,11 @@
-# 💬 KRUX Finance - Tech Intern Assessment
+# 💬 KRUX Finance
 
-This project implements a **Customer Support Chat System** built using **Next.js**, **TypeScript**, and **Tailwind CSS**.
+This project implements a Customer Support Chat System built using Next.js,TypeScript, and Tailwind CSS.
 
 It contains two main modules:
 
-1. 🧑‍💼 **Customer Chatbox** — where customers can chat with Krux (AI finance assistant).
-2. 🛠 **Support Dashboard** — where support agents can view, search, filter, and manage all customer chats.
+1. 🧑‍💼 Customer Chatbox — where customers can chat with Krux (AI finance assistant).
+2. 🛠 Support Dashboard — where support agents can view, search, filter, and manage all customer chats.
 
 ---
 
@@ -45,8 +45,4 @@ It contains two main modules:
 | State Management | React Hooks (`useState`, `useEffect`) |
 | Storage | Browser LocalStorage |
 | API | OpenAI API (for chat replies) |
-
----
-
-## 📂 **Project Structure**
 
